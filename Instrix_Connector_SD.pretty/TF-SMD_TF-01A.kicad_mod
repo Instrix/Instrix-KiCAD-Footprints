@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 5.45 -6.18 0)
 		(layer "F.SilkS")
-		(uuid "7532345d-d4a6-4677-af65-690fa7ea6b26")
+		(uuid "a78124e6-c4e3-4657-a29d-c917239290cd")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "TF-SMD_TF-01A"
 		(at 0 9.276 0)
 		(layer "F.Fab")
-		(uuid "edec4ade-df92-471f-ac8c-79c301001ec5")
+		(uuid "8858734e-304e-4a18-81ff-2a4abf53a7d1")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "253f4830-2700-453d-9609-16e663bebbfd")
+		(uuid "a758bedb-3282-4aa4-9593-06c05e17c784")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0fb668cd-07fd-42e4-ba13-2c1c583851b8")
+		(uuid "6c94cd0e-ce1f-44e0-af68-1f6b5ceefccf")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -335,7 +335,7 @@
 	(embedded_fonts no)
 	(model "${INSTRIX_PACKAGES_3D}/TF-SMD_TF-01A.3dshapes/TF-SMD_TF-01A.step"
 		(offset
-			(xyz 0 -5.265 0)
+			(xyz 0 -5.265 0.1)
 		)
 		(scale
 			(xyz 1 1 1)
