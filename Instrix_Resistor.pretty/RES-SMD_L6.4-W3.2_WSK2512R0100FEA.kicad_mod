@@ -1,0 +1,174 @@
+(footprint "RES-SMD_L6.4-W3.2_WSK2512R0100FEA"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -5.2 0)
+		(layer "F.SilkS")
+		(uuid "58d70405-4555-4f23-839d-ed7797491526")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "RES-SMD_L6.4-W3.2_WSK2512R0100FEA"
+		(at 0 5.2 0)
+		(layer "F.Fab")
+		(uuid "2af2781e-ebac-4c90-b1f8-925ba3b7d201")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a13e1217-f2b4-4393-afe2-443cb12ba6d6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1d94d44-67de-40a0-9dc6-2a374e3a050d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6ec59859-2a8e-4b91-a112-94df0cf29a60")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.61 -1.65)
+		(end 1.61 -1.65)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "71bd31b2-eb61-464f-a808-918116b9f758")
+	)
+	(fp_line
+		(start -1.61 1.65)
+		(end 1.61 1.65)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cd2384e6-72e7-451c-96d2-487e9d05b9a2")
+	)
+	(fp_line
+		(start -3.2 -1.6)
+		(end 3.2 -1.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6bf3185f-1fb8-4b60-bb3c-80b62906634b")
+	)
+	(fp_line
+		(start -3.2 1.6)
+		(end -3.2 -1.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d9c0e94f-7de7-42aa-90b7-4e529cf230bf")
+	)
+	(fp_line
+		(start 3.2 -1.6)
+		(end 3.2 1.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "45c9bd1c-061e-4d57-9f88-aaa1213cc38f")
+	)
+	(fp_line
+		(start 3.2 1.6)
+		(end -3.2 1.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "66c75575-de4f-4e9a-9d57-e2dd22821aeb")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "d16da531-3109-41fa-b459-f2d4707c5953")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -2.99 -0.63)
+		(size 2.29 2.03)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1231527094)
+		(uuid "07903aab-0828-4990-a225-dcb0650f9806")
+	)
+	(pad "2" smd roundrect
+		(at -2.69 1.2)
+		(size 1.7 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "a555ef07-2761-4385-a268-8d594e8f8fbc")
+	)
+	(pad "3" smd roundrect
+		(at 2.69 -1.2)
+		(size 1.7 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "2af8f6ac-6ada-4830-9cbd-119fd7e7a878")
+	)
+	(pad "4" smd roundrect
+		(at 2.99 0.63)
+		(size 2.29 2.03)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1231527094)
+		(uuid "ad73fa18-69d0-4a84-8c84-59a99b73c28c")
+	)
+	(embedded_fonts no)
+	(model "${INSTRIX_PACKAGES_3D}/RES-SMD_L6.4-W3.2_WSK2512R0100FEA.3dshapes/RES-SMD_L6.4-W3.2_WSK2512R0100FEA.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

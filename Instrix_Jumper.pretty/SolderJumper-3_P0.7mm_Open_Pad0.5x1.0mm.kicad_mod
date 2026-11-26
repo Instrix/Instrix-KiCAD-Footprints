@@ -1,0 +1,217 @@
+(footprint "SolderJumper-3_P0.7mm_Open_Pad0.5x1.0mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SMD solder jumper, 3 pads 0.5x1.0mm, 0.2mm gaps, open")
+	(tags "solder jumper open 3pad")
+	(property "Reference" "REF**"
+		(at 0 -1.56 0)
+		(layer "F.SilkS")
+		(uuid "516c28e4-3555-4089-86ca-f5247033dbfa")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SolderJumper-3_P0.7mm_Open_Pad0.5x1.0mm"
+		(at 0 1.56 0)
+		(layer "F.Fab")
+		(uuid "192e22e5-5a45-411d-ad54-f622e7bf3f42")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fba28f5c-d05d-45dc-80ce-107aeb9013ce")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "SMD solder jumper, 3 pads 0.5x1.0mm, 0.2mm gaps, open"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1a081eec-3694-4305-8778-5b8beb09bb68")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(zone_connect 1)
+	(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.44999999999999996 -0.5)
+		(end 0.44999999999999996 0.5)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "ed04b453-ca07-428a-be55-ee810c2661a0")
+	)
+	(fp_line
+		(start -1.21 -0.76)
+		(end 1.21 -0.76)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "800a6e19-6841-433b-95f6-0bea14ed2c85")
+	)
+	(fp_line
+		(start 1.21 -0.76)
+		(end 1.21 0.76)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5a58fee7-a7f1-483a-9acb-4534da835d2b")
+	)
+	(fp_line
+		(start 1.21 0.76)
+		(end -1.21 0.76)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0aaa97af-24d6-4e88-9752-728afb6f7db5")
+	)
+	(fp_line
+		(start -1.21 0.76)
+		(end -1.21 -0.76)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f6cc5266-eab8-48a0-ac72-4200baebd3b6")
+	)
+	(fp_line
+		(start -0.95 -0.5)
+		(end 0.95 -0.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "532c3856-fb6a-4c9f-b7b8-16a8e34940b9")
+	)
+	(fp_line
+		(start 0.95 -0.5)
+		(end 0.95 0.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "68db4ec5-2050-4665-9edd-6129c179a4c8")
+	)
+	(fp_line
+		(start 0.95 0.5)
+		(end -0.95 0.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a729f26e-90ac-48a7-8af7-c25b3e676c81")
+	)
+	(fp_line
+		(start -0.95 0.5)
+		(end -0.95 -0.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "03666e53-0f1c-4749-8ab5-c6e576696fa6")
+	)
+	(fp_line
+		(start -1.46 -1.01)
+		(end 1.46 -1.01)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a31170d6-e6de-436c-8b49-bacaa739971a")
+	)
+	(fp_line
+		(start 1.46 -1.01)
+		(end 1.46 1.01)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "eac514c6-97a9-4244-9c99-c4b992c8de7a")
+	)
+	(fp_line
+		(start 1.46 1.01)
+		(end -1.46 1.01)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6c717dd0-fa3b-4af7-b58e-6359983e0ad1")
+	)
+	(fp_line
+		(start -1.46 1.01)
+		(end -1.46 -1.01)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "444e9ebb-3443-4fa5-b9b4-6562c433c760")
+	)
+	(fp_line
+		(start -0.95 -0.65)
+		(end -0.45 -0.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2ed095fb-b0f5-414e-ba0d-c2b434bb73ca")
+	)
+	(pad "1" smd rect
+		(at -0.7 0)
+		(size 0.5 1.0)
+		(layers "F.Cu" "F.Mask")
+		(uuid "1a5c0371-234d-4a13-a194-794e5777a643")
+	)
+	(pad "2" smd rect
+		(at 0.0 0)
+		(size 0.5 1.0)
+		(layers "F.Cu" "F.Mask")
+		(uuid "821b831b-5ce3-4f49-a0af-515e381ebbe8")
+	)
+	(pad "3" smd rect
+		(at 0.7 0)
+		(size 0.5 1.0)
+		(layers "F.Cu" "F.Mask")
+		(uuid "12907f77-e53b-4ab6-8346-bc42ca3d58e0")
+	)
+	(embedded_fonts no)
+)
