@@ -216,20 +216,18 @@
 			)
 		)
 	)
-	(pad "" thru_hole circle
+	(pad "" np_thru_hole circle
 		(at -5.71 -2.92)
 		(size 3.2 3.2)
 		(drill 3.2)
 		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
 		(uuid "85125f1b-5126-4951-baaa-f26a85fb3209")
 	)
-	(pad "" thru_hole circle
+	(pad "" np_thru_hole circle
 		(at 5.72 -2.92)
 		(size 3.2 3.2)
 		(drill 3.2)
 		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
 		(uuid "86cf6b5f-006e-470f-b266-b89e68689d20")
 	)
 	(pad "1" thru_hole circle
