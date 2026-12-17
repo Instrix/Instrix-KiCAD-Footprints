@@ -1,0 +1,89 @@
+(footprint "Stamp_Socket_2x04_P2.54mm_SMD_Placement"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Placement-only footprint for a 2x04 2.54 mm vertical SMD female socket (e.g. PM254-2-04-S-8.5) that mates an Instrix stamp module. No pads: the socket is soldered to the pads of the stamp footprint (Instrix_Eth_Stamp_H) underneath. Carries the BOM line, the pick-and-place centroid and the 3D model. Long axis along X.")
+	(tags "socket 2x04 2.54mm SMD placement stamp")
+	(property "Reference" "REF**"
+		(at 0 -3.6 0)
+		(layer "F.Fab")
+		(uuid "64b60e20-a103-4e17-9bed-feee88a04e60")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PM254-2-04-S-8.5"
+		(at 0 3.6 0)
+		(layer "F.Fab")
+		(uuid "3179009e-0613-4f03-8e6e-76c7bd2de46b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "848d4645-903f-4634-8308-06d6f80ca3dd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "2x04 2.54 mm SMD female socket for stamp module, placement only"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ca08413d-17bd-4636-bf59-789b19249909")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -5.08 -2.54)
+		(end 5.08 2.54)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "2a1718a1-d8a5-4175-9dad-95edd5d7d3f9")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "3d8eff50-2481-4838-999f-565a4a5560ee")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x04_P2.54mm_Vertical_SMD.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
+)
