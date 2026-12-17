@@ -51,7 +51,7 @@
 			)
 		)
 	)
-	(attr smd)
+	(attr smd exclude_from_pos_files exclude_from_bom)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
 		(start -65.0 -32.5)
@@ -108,7 +108,7 @@
 		(uuid "bed35bca-682b-4f01-ae5b-9d8d7de24b2b")
 	)
 	(fp_text user "P0"
-		(at 50.5 -22.5 0)
+		(at 50.5 -23.5 0)
 		(layer "F.SilkS")
 		(uuid "9e4e32e1-590d-409c-b201-9c2748c45dd9")
 		(effects
@@ -130,7 +130,7 @@
 		(uuid "ae2c8d44-a6b2-47ec-b8ed-f34efb3a7b99")
 	)
 	(fp_text user "P1"
-		(at 38.0 -22.5 0)
+		(at 38.0 -23.5 0)
 		(layer "F.SilkS")
 		(uuid "5a51bebf-37ba-4ce9-a8c2-66fe8983344e")
 		(effects
@@ -152,7 +152,7 @@
 		(uuid "daff84a9-969f-413f-a64e-b3dbe10c9350")
 	)
 	(fp_text user "P2"
-		(at 21.5 -22.5 0)
+		(at 21.5 -23.5 0)
 		(layer "F.SilkS")
 		(uuid "4d27eb4c-1793-4b7e-8262-0b43521e1cac")
 		(effects
@@ -174,7 +174,7 @@
 		(uuid "cf809589-776a-4c3b-b1c1-fcfe43fc8bc8")
 	)
 	(fp_text user "P3"
-		(at 9.0 -22.5 0)
+		(at 9.0 -23.5 0)
 		(layer "F.SilkS")
 		(uuid "16df7adb-b317-41ea-8c38-6cf73b700b19")
 		(effects
@@ -196,7 +196,7 @@
 		(uuid "13e2d652-7b0c-4d28-8b0a-1e8f18388a60")
 	)
 	(fp_text user "P4"
-		(at -7.5 -22.5 0)
+		(at -7.5 -23.5 0)
 		(layer "F.SilkS")
 		(uuid "db2434ee-60b1-4bfe-943a-ed4eac2d243b")
 		(effects
@@ -218,7 +218,7 @@
 		(uuid "d3576cf7-21e1-402f-9094-16167380bcb0")
 	)
 	(fp_text user "P5"
-		(at -20.0 -22.5 0)
+		(at -20.0 -23.5 0)
 		(layer "F.SilkS")
 		(uuid "db2ebc31-39b9-4461-8ff4-c76f2f225009")
 		(effects
@@ -240,7 +240,7 @@
 		(uuid "7d7ed109-6cce-41f5-b130-dd0b92b72e41")
 	)
 	(fp_text user "P6"
-		(at -36.5 -22.5 0)
+		(at -36.5 -23.5 0)
 		(layer "F.SilkS")
 		(uuid "e0f650be-a043-4d44-b7f3-581eebf9bbbb")
 		(effects
@@ -262,7 +262,7 @@
 		(uuid "290c1b79-c367-44e4-935d-76a4acf3c689")
 	)
 	(fp_text user "P7"
-		(at -50.5 -22.5 0)
+		(at -50.5 -23.5 0)
 		(layer "F.SilkS")
 		(uuid "8cf79277-f9cd-4fc7-bff4-6d325af67379")
 		(effects
